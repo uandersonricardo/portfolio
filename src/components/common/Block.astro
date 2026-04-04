@@ -1,0 +1,10 @@
+---
+const { class: className, ...rest } = Astro.props;
+---
+
+<div
+  class={`bg-block rounded-4xl w-full min-h-4xl p-4 ${className || ""}`}
+  {...rest}
+>
+  <slot />
+</div>

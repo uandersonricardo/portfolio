@@ -1,0 +1,26 @@
+---
+import Block from "../common/Block.astro";
+import { Icon } from "astro-icon/components";
+---
+
+<Block class="flex justify-between items-center text-muted">
+  <div class="flex items-center gap-2">
+    <Icon name="tabler:map-pin" class="w-6 h-6" />
+    Recife, Brazil
+  </div>
+  <div class="flex items-center gap-2">
+    <span id="current-time"></span>
+    <Icon name="tabler:moon" class="w-6 h-6" />
+  </div>
+</Block>
+
+<script>
+  function updateTime() {
+    const now = new Date();
+    const timeString = now.toLocaleTimeString();
+    document.getElementById("current-time")!.textContent = timeString;
+  }
+
+  setInterval(updateTime, 1000);
+  updateTime();
+</script>

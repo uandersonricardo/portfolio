@@ -1,0 +1,437 @@
+# buzu
+
+Bom dia! Eu sou Alexandre, e essa é Marina. Nós somos do Buzu, uma equipe que busca melhorar a experiência do uso de ônibus nas cidades. Por isso, hoje nós vamos falar da história de duas pessoas, que são usuário de ônibus aqui no Recife e que utilizam esse meio de transporte todos os dias para chegar ao local de trabalho e voltar para casa
+
+A - E esse é o buzu! nosso aplicativo pra melhorar a experiência dos passageiros de ônibus.
+
+A - E o que nós oferecemos? Para os passageiros nós fornecemos informação precisa e confiável sobre a situação do ônibus, e essa informação vem da própria comunidade. A vantagem disso é que são pessoas que estão dentro do ônibus que estão fornecendo as informações em tempo real. E como forma de recompensar os usuários por contribuir com a comunidade, nós damos moedas para eles, que podem ser trocadas por desconto em lojas parceira.
+
+Para ganhar moedas basta o usuário fornecer informações sobre seu ônibus no app (como essas que estão na tela (accesibilidade, ar-condicionado), ou localização do GPS) que ele já pode usufruir dos seus benefícios.
+
+
+Para as empresas anunciantes, oferecemos um incrível meio de comunicação direta com os passageiros que transitam por aquela região ou frequentemente passam por perto. É uma oportunidade única para anunciar seus produtos ou serviços de forma direta e impactante, especialmente para os negócios locais próximos às paradas de ônibus.
+
+Já para os anunciantes o buzu oferece  a oportunidade de divulgar seu estabelecimento para para passageiros que transitam por aquela região, através da vitrine virtual onde podem expor seus produtos, promoções e redes sociais. Transformando consumidores em potencial em clientes, aqui estão os feedbacks de alguns estabelecimentos com que conversamos sobre o buzu, A crazy donuts adorou a proposta do tipo de anúncio que fornecemos, a santo doce a opção da vitrine virtual e a kairos gostou da possibilidade de divulgar o local da sua cafeteria e também do estímulo das moedas
+
+Além da vitrine virtual que mencionamos anteriormente, o plano básico de anúncios do buzu oferece 30 mil visualizações dos anúncios, relatórios básicos, exibição no mapa e suporte por e-mail a partir de 30 reais mensais. Mas para os estabelecimentos que tiverem interesse, oferecemos também diversas opções de personalização do plano, como: relatórios avançados, destaque na busca, suporte personalizado, notificações personalizadas e linhas patrocinadas.
+
+
+Matheus Andrade
+
+Uanderson Ricardo
+
+Marina Paixão
+
+Mônica
+
+Humberto Lopes
+
+Almir
+
+Maria Eduarda
+
+Alexandre Burle
+
+Rodrigo Duarte
+
+Elizama
+
+Edson
+
+
+---
+
+# ssl-core
+
+ssl-core
+This repository contains the next yet-to-be-developed software for the RoboCup Small Size Soccer.
+
+It consists in a long-term project that applies the concept of microservices to robotics, taking the utmost care to meet the latency and resource management requirements that exist in the category while having a portable, modular, and scalabe software.
+
+The ssl-core project is organized as a language-agnostic monorepo package-by-feature microservices. Top-level directories contains its own README.md and are individually responsible for describing its purpose.
+
+Projeto de modernização do software da RoboCup Small Size Soccer, aplicando o conceito de microserviços e microfrontends à robótica, com foco em portabilidade, modularidade e escalabilidade, atendendo aos requisitos de latência e gerenciamento de recursos da categoria.
+
+ssl-core provides a framework for building distributed applications applied in the SSL environment that addresses the limitations of traditional monolithic software systems used in the category. The proposed approach is a microservice architecture that allows independent development and deployment in any technology, enhancing agility and reducing the risk of system-wide failures. 
+
+To validate the system’s technologies, scope, and robustness, we developed the SSL VAR as an MVP of this repository aiming to use it in official competitions in the near future. SSL VAR provides real-time 3D visualization of the match (see figure below), as well as an analysis of past plays through replay at specific timestamps or events, such as fouls, penalties, or goals. 
+
+
+
+To improve the separation of concerns within the system, the application's GUI was detached from the core business logic handled by adopting a microfrontend architecture as a modern approach to building user interfaces. Thus, the microfrontend services can be separately deployed and accessed as a vision client, similar to the ssl-vision-client, but providing 3D visualization with the same functionalities as the complete proposed SSL VAR system.
+
+https: //github.com/ssl-core/ssl-core
+
+---
+
+# ui-automation
+
+A Golang wrapper for the Windows UI Automation API, providing a simple interface for automating Windows applications.
+
+https: //github.com/uandersonricardo/uiautomation
+
+---
+
+# oton-io
+
+oton.io
+Sobre o Projeto
+Projeto proposto pela disciplina Engenharia de Software (IF977) - CIn UFPE, cujo objetivo é desenvolver um sistema com temática livre. Além disso, o projeto tem por objetivo aplicar todos os conceitos que foram abordados ao longo da disciplina.
+
+A Plataforma
+O oton.io é um sistema de submissão de atividades, trabalhos, provas e avaliações empresariais, mais coerente com o ambiente remoto/online. A plataforma traz características que facilitam todo o processo de um exame: criação, aplicação, correção/análise e retorno.
+
+Um sistema de submissão de atividades, trabalhos, provas e projetos mais coerente com o EAD e o ensino remoto. Esse ambiente amigável facilitará todo o processo de um exame: criação, aplicação, análise e retorno. 
+
+Programadores:
+Alexandre Burle 
+Danilo Vaz
+Matheus Andrade
+Uanderson Ricardo
+
+https: //www.youtube.com/watch?v=tPkRVAbLi5M
+
+---
+
+# betwin-io
+
+O betwin.io é uma plataforma de apostas com design ousado e inovador trazendo as mais diversas modalidades esportivas com as melhores odds do mercado, com um site rápido e agradável o betwin.io vai revolucionar o mercado de apostas online.
+
+Análise de casos de uso
+- Cadastro
+- Login
+- Depositar
+- Apostar
+- Favoritar partida
+
+Projeto
+- Mapeamento das classes do sistema
+- Arquitetura do sistema
+- Diagrama de pacotes
+
+betwin.io
+Repositório para a centralização das entregas da disciplina de Análise e Projeto de Sistemas (IF718) do Centro de Informática da UFPE, na qual será modelado o projeto betwin.io.
+
+O betwin.io é uma plataforma de apostas online que oferece a melhor experiência e os melhores serviços de apostas com as melhores odds do mercado. O usuário pode fazer apostas simples, combinadas, acompanhar as estatísticas das partidas, encerrar as apostas antecipadamente e até favoritar as partidas que mais lhe interessam. Além disso, o betwin.io possui a feature exclusiva de limite de perda diário, dando mais segurança ao apostador — evitando que aja de forma imprudente com seu dinheiro.
+
+Equipe
+Danilo Vaz Marcolino Alves (dvma)
+Uanderson Ricardo Ferreira da Silva (urfs)
+
+
+https: //github.com/uandersonricardo/betwin.io
+
+---
+
+# intercam
+
+O InterCam é um sistema IoT destinado a verificar a presença de pessoas que desejam entrar em um ambiente específico e permitir a entrada somente após aprovação do responsável pelo local. Para isso, o sistema utiliza um sensor de presença, uma câmera e motores para controle de tranca e abertura de portas.
+Para o escopo da disciplina, entretanto, não seremos capazes de controlar uma porta real com os atuadores necessários. Desse modo, iremos utilizar um LED vermelho e um LED verde, os quais representarão a porta fechada ou aberta, respectivamente.
+
+Componentes:
+
+Camada de Dispositivo
+Sensor de Distância: O sensor de distância será o dispositivo responsável pela detecção do aparecimento de uma pessoa à entrada do recinto. Corresponderá à entrada de gatilho para o prosseguimento do sistema.
+
+Raspberry Pi:  A Raspberry Pi é o microcontrolador que será responsável por processar o sinal recebido do sensor de distância e enviar uma notificação ao dispositivo de controle da câmera, alertando-o sobre a presença de alguém na entrada. 
+
+LEDs: Os LEDs serão responsáveis pela representação do estado da porta. Como estamos tratando de um protótipo, não estaremos aptos a controlar uma porta real com os atuadores necessários. Assim, os LEDs representarão o estado de porta fechada (LED vermelho aceso) ou porta aberta (LED verde aceso).
+
+Buzzer: O Buzzer será responsável pelo aviso sonoro da abertura da porta. O som do Buzzer indicará ao indivíduo que deseja adentrar no ambiente se a sua solicitação foi aceita ou rejeitada pelo dono do recinto.
+
+Webcam: A Webcam será responsável pela captura da imagem do indivíduo que deseja entrar no ambiente. A câmera utilizada para o protótipo será a WebCam presente no computador.
+
+Camada de FOG
+Computador: O computador será o dispositivo da camada de Fog, o qual será responsável pelo recebimento do sinal de ativação da câmera, por parte do microcontrolador (Raspberry Pi), pela ativação e recebimento das imagens proveniente da câmera, e pela comunicação com o servidor para envio da foto capturada do indivíduo.
+
+Camada de Nuvem
+Aplicação Web: A aplicação web será responsável por receber os dados do computador, armazenar no banco de dados e notificar o usuário de que algum indivíduo deseja entrar no recinto. Na mesma aplicação, o usuário consegue aprovar ou rejeitar a tentativa de entrada e acessar as estatísticas do sistema. Além disso, o usuário consegue adicionar novas pessoas conhecidas ao sistema, liberando ou impedindo a entrada de um determinado visitante de maneira automática. O deploy do servidor foi realizado utilizando a plataforma render. 
+
+https: //github.com/uandersonricardo/intercam
+
+---
+
+# colab-io
+
+colab.io
+Web-based IDE para a disciplina de IN1007 - Paradigmas de Linguagens de Programação
+
+Equipe
+Nome	E-mail
+Matheus Vinicius Teotonio do Nascimento Andrade	mvtna@cin.ufpe.br
+Uanderson Ricardo Ferreira da Silva	urfs@cin.ufpe.br
+
+Sobre o projeto
+O colab.io é uma IDE web voltada ao exercício dos conceitos e linguagens estudados na disciplina de PLP (Paradigmas de Linguagens de Programação). O ambiente oferece uma interface intuitiva e acessível pelo navegador, permitindo que os alunos escrevam, executem e documentem código de forma incremental, no estilo de notebooks interativos.
+
+A aplicação é inspirada no Google Colab e permite criar workspaces com múltiplos notebooks, divididos em células independentes — uma por linguagem, uma por conceito, no ritmo de cada aluno.
+
+Funcionalidades
+📓 Notebooks — Crie workspaces com múltiplos arquivos e organize seu código em células executáveis.
+▶ Execução — Execute código diretamente no navegador, com suporte às linguagens da disciplina.
+🔤 Multi-linguagem — Suporte planejado para todas as linguagens abordadas em PLP.
+📝 Documentação — Adicione anotações e documentação junto ao código, em células de texto livre.
+
+https: //github.com/uandersonricardo/projeto-plp
+
+---
+
+# po-que-homem
+
+Alice Oliveira - aoqb
+Ana Albuquerque - alas3
+Dayane Lira - dls6
+Victória Luisi - vlsc
+Renato Henrique - rhas
+Uanderson Ricardo - urfs
+
+---
+
+# eds-2.0
+
+Esportes da Sorte — Hackathon EDScript 2026
+Projeto desenvolvido para o Hackathon EDScript 2026, Desafio 01: Mobile & UX.
+
+Sobre o Desafio
+Desafio 01 — Recriação Mobile Nativa Reconstruir jornadas essenciais do site da Esportes da Sorte em uma experiência mobile nativa de alta performance e acessibilidade.
+
+Equipe MUNix
+Nome	Papel
+Marina Paixão	Designer
+Natalie Chaves	Designer
+Uanderson Silva	Desenvolvedor
+Maria Eduarda Paixão	Negócios
+Funcionalidades
+Sistema Multiagente
+Três agentes de IA cobrindo o ciclo de vida completo do usuário, com LLMs reais via OpenRouter e backend próprio:
+
+Agente	Função
+Onboarding	Conduz o novo usuário pelo cadastro, explica funcionalidades e personaliza a experiência inicial com base nas preferências coletadas
+Tipster	Analisa as partidas disponíveis e sugere apostas personalizadas contextualmente à tela que o usuário está navegando
+Suporte	Atendimento conversacional com histórico persistido, responde dúvidas, resolve problemas e encaminha ações dentro do app
+Cada agente mantém sessão e histórico de conversa no backend, garantindo contexto entre interações.
+
+Nova UI/UX
+Acessibilidade: modo claro, alto contraste, redução de animações, texto maior — pensado para o público mais velho
+Simplicidade: fluxos mais claros, menos cliques, ícones maiores, navegação hierárquica mais direta
+Retenção e exploração: prévia em vídeo dos jogos, estatísticas de partidas, seção Copa do Mundo, homepage personalizada com base no perfil do cliente
+Responsabilidade: limites de aposta e depósito configuráveis (diário, semanal, mensal), exclusão temporária e auto-exclusão permanente de conta
+Homepage Personalizada
+A página inicial é gerada dinamicamente com base no perfil do usuário. Um banco de dados RAG simulado armazena embeddings de perfis e jogos, e ao fazer login o sistema recupera as categorias e jogos mais relevantes para aquele usuário, reordenando a homepage sem intervenção manual.
+
+Gamificação
+Roleta da Sorte: roleta animada com prêmios, acessível pela homepage
+Mini-jogo: jogo integrado para engajamento entre apostas
+Ranking semanal: placar dos maiores ganhos da semana com avatares e níveis
+Sistema de níveis: progressão clara — Bronze → Prata → Ouro → Platina → Ametista — com badge visível no perfil
+Aumento de Receita
+Depósito recorrente via PIX automático com valor e frequência configuráveis pelo usuário
+Arquitetura
+┌─────────────────────┐        ┌─────────────────────────────┐
+│   React Native App  │ ──────▶│        Express Backend      │
+│   (Expo)            │        │                             │
+│                     │        │  ┌──────────────────────┐   │
+│  - UI/UX            │        │  │   Agente Onboarding  │   │
+│  - Contexts         │        │  │   Agente Tipster     │   │
+│  - React Query      │        │  │   Agente Suporte     │   │
+│  - Expo Router      │        │  └──────────┬───────────┘   │
+└─────────────────────┘        │             │               │
+                               │  ┌──────────▼───────────┐   │
+                               │  │   OpenRouter (LLMs)  │   │
+                               │  │  GLM / GPT / Gemini  │   │
+                               │  └──────────────────────┘   │
+                               │                             │
+                               │  ┌──────────────────────┐   │
+                               │  │  RAG Database (mock) │   │
+                               │  │  Embeddings de perfil│   │
+                               │  └──────────────────────┘   │
+                               └─────────────────────────────┘
+Fluxo dos Agentes
+Usuário abre o app
+      │
+      ▼
+Agente Onboarding ──▶ coleta preferências ──▶ personaliza homepage via RAG
+      │
+      ▼
+Navega pelo app ──▶ Agente Tipster (contextual por tela)
+      │
+      ▼
+Tem dúvida/problema ──▶ Agente Suporte (histórico persistido)
+Dados
+Os dados utilizados são mockados a partir de fontes reais, com freeze no dia 21/03/2025:
+
+Fonte	Dados
+Sporting Tech	Catálogo de jogos, slots, provedores e metadados de produtos
+BetsAPI	Partidas ao vivo, fixtures, odds e estatísticas de esportes
+RAG Database (mock)	Embeddings de perfis de usuários e histórico de preferências para personalização da homepage
+O backend e os agentes LLM são reais e funcionais — apenas os dados de origem são mockados/congelados para garantir consistência durante a apresentação.
+
+Stack
+Camada	Tecnologia
+Mobile	React Native (Expo)
+Backend	Node.js + Express
+LLMs	OpenRouter — GLM 4.5 Air / GPT-5 Mini / Gemini 3.0 Flash
+Personalização	RAG com embeddings mockados
+Deploy	Render
+
+---
+
+# bemobi-hub
+
+O desafio de 2025 consistiu em desenvolver uma solução utilizando agentes de inteligência artificial para otimizar a experiência de pagamentos dos clientes finais da empresa. Mas esse ano foi diferente, além do desafio do hacka, também precisávamos nos superar e propor uma solução mais completa, diferente de tudo que havíamos feito.
+
+E após muita pesquisa, priorização, criatividade e estratégia, desenvolvemos o "Bemobi Hub", um superapp impulsionado por quatro agentes de IA focados em onboarding, pagamentos, segurança e suporte, orquestrados pela Grace (assistente da Bemobi) e alimentados por Open Finance, APIs e RAG para proporcionar uma jornada segura, fluida e inteligente!
+
+---
+
+# bemore
+
+Hackathon Bemobi - Equipe MUNix
+Este repositório contém as soluções desenvolvidas para o Hackathon Bemobi 2024 pela equipe MUNix: o Bemobi Connect e o Bemobi Assistant. Essas soluções foram criadas para aprimorar a experiência do usuário e facilitar a gestão de pagamentos recorrentes por meio de uma plataforma centralizada e com recursos inteligentes.
+
+🔗 Bemobi Connect
+O Bemobi Connect é uma plataforma que unifica todas as empresas que utilizam os serviços de pagamentos recorrentes da Bemobi, permitindo que os usuários visualizem, gerenciem e paguem suas assinaturas em um único local. A proposta é simplificar a vida do usuário e garantir transparência e controle sobre seus pagamentos de diferentes serviços.
+
+🤖 Bemobi Assistant
+O Bemobi Assistant é uma inteligência artificial que opera tanto dentro do Bemobi Connect quanto em soluções white-label oferecidas aos parceiros da Bemobi. Essa IA acompanha toda a jornada de pagamento do usuário, fornecendo:
+
+Lembretes automáticos sobre vencimento de assinaturas.
+Suporte ao cliente em tempo real, resolvendo dúvidas comuns.
+Sugestões inteligentes de economia e controle financeiro.
+O Bemobi Assistant é uma peça-chave para aumentar a eficiência dos serviços e melhorar a experiência do usuário.
+
+🛡 Tecnologias Utilizadas
+Backend:
+
+Node.js
+Express
+ChatGPT 4o-mini
+Retrieval Augmented Generation
+Frontend:
+
+Vite
+Vue.js
+TailwindCSS
+Web Speech API
+🎯 Objetivo do Projeto
+Facilitar a vida dos usuários que usam serviços com pagamentos recorrentes, consolidando todas as informações em uma única plataforma. Além disso, o Bemobi Assistant atua como um suporte inteligente, simplificando a jornada do usuário com recursos automatizados e sugestões personalizadas.
+
+👥 Equipe MUNix
+Marina Paixão
+Natalie Chaves
+Uanderson Ricardo
+
+---
+
+# olx-360
+
+Depois de duas semanas de muita pesquisa, dedicação e esforço, eu (design) Marina Paixão (design) e Uanderson Ricardo (dev), criamos nossa solução: o OLX 360°. Um conjunto de funcionalidades baseadas em Inteligência Artificial para aprimorar a experiência de compra do usuário dentro da OLX. 
+
+---
+
+# face-the-wall
+
+Desenvolvido para ajudar as pessoas a moverem seus corpos de forma divertida durante uma chamada em grupo com amigos, o projeto Face the Wall, desenvolvido por quatro estudantes do curso de Engenharia da Computação do Centro de Informática (CIn) da UFPE, foi o grande campeão do F8 Refresh Hackathon do Facebook. Os alunos Alexandre de Queiroz Burle, Danilo Vaz Marcolino Alves, Matheus Vinícius Teotonio do Nascimento Andrade e Uanderson Ricardo Ferreira da Silva compuseram a única equipe brasileira a ser premiada na competição internacional.
+
+A ideia do projeto nasceu da preocupação com o aumento do tempo em que as pessoas passaram a ficar sentadas em suas cadeiras, quer estejam trabalhando online ou conversando com amigos, por conta da pandemia. Neste contexto, através do Face the Wall, os jogadores entram em salas com seus amigos e usam a câmera para capturar poses que devem ser replicadas pelos adversários no menor tempo possível. 
+
+O hackathon, que ocorreu de forma online entre os dias 03 a 10 de maio, foi composto por 4 trilhas,
+2 usando Spark AR e 2 usando Wit.ai. A equipe do CIn escolheu desenvolver o projeto através da trilha do Wit.ai.
+
+Na primeira semana de maio, entre os dias 3 e 10, aconteceu o F8 Refresh Hackathon promovido pelo Facebook. O Hackathon girava em torno de dois produtos do Facebook – Spark AR e Wit.ai. Minha equipe e eu decidimos seguir o caminho do Wit.ai, seguindo o tema: "Wit.ai Track 2 - Take your AR/VR experiences to the next level with Voice". Assim, criamos o Face the Wall, um jogo em realidade aumentada, cujo objetivo é permitir aos usuários que se divirtam e interajam com seus amigos de uma forma que não fiquem sentados. Após uma semana intensa de trabalho, o projeto foi submetido. E hoje, o tão esperado resultado saiu: nós ganhamos o primeiro lugar na categoria, sendo os únicos brasileiros dentre os vencedores!!! 
+Muito orgulho de ter feito parte desse projeto, de ter aprendido bastante coisa e de ter compartilhado esses dias de trabalho e diversão junto com meus amigos. 
+
+https: //www.youtube.com/watch?v=3reQlQ-Hjm4
+
+---
+
+# cobrinha-io
+
+Jogo multiplayer desenvolvido em Allegro onde um jogador controla uma serpente em um espaço aberto, tentando aumentar seu comprimento e derrotar os outros jogadores.
+
+Cobrinha.io é um jogo multiplayer desenvolvido em conjunto com os estudantes hlfs2, dvma, ascm e lema. Os jogadores controlam uma cobra em um ambiente aberto repleto de alimentos. O objetivo principal do jogo é fazer a serpente crescer ao engolir a maior quantidade de massa possível sem chocar-se com outro jogador.
+
+O jogo é resultado de um projeto proposto pela disciplina IF669ec - Introdução a Programação. Desenvolvido na linguagem C, a biblioteca Allegro foi utilizada para gráficos, gerenciamento de entradas, efeitos sonoros e timers; enquanto a conexão em rede local foi baseada em uma biblioteca fornecida pelos monitores da cadeira.
+
+Para a execução do jogo, é necessário estar em ambiente Linux e com o Allegro 5 instalado. Basta abrir a pasta do jogo pelo terminal e digitar o comando "make all". Quando 4 jogadores se conectam ao mesmo servidor, a partida se inicia automaticamente.
+
+---
+
+# guitar-io
+
+Jogo single-player desenvolvido em Allegro onde o objetivo do jogador é acertar as notas da guitarra conforme a música escolhida, aumentando sua pontuação.
+
+Guitar.io é um jogo musical desenvolvido em Allegro em conjunto com os estudantes hlfs2, dvma, aqb e mvtna. O jogador escolhe uma dentre uma seleção de músicas para tocá-la. As notas são pequenos blocos que percorrem um braço de guitarra, que devem ser atingidos no momento exato em que aquela nota se sincroniza com a música.
+
+O jogo é resultado de um projeto proposto pela disciplina IF817 - Interface Hardware-Software. Desenvolvido na linguagem C, a biblioteca Allegro foi utilizada para gráficos, gerenciamento de entradas, efeitos sonoros e timers; e, originalmente, o jogo foi feito para trabalhar com os periféricos da placa FPGA DE2i-150.
+
+Para a execução do jogo, é necessário estar em ambiente Linux e com o Allegro 5 instalado. Basta abrir a pasta do jogo pelo terminal e digitar o comando "make all".
+
+---
+
+# dino-io
+
+Jogo single-player desenvolvido em Assembly x86 NASM (Modo Real), baseado no jogo running T-Rex do Google Chrome, onde um jogador controla um dinossauro e tenta desviar de cactos e de outros dinossauros.
+
+Dino.io é um jogo do tipo "endless runner" desenvolvido junto com hlfs2 e dvma. O jogador controla um dinossauro que corre em um ambiente infinito tentando desviar dos obstáculos que tentam colidir com ele.
+
+O jogo é resultado de um projeto proposto pela disciplina IF677 - Infra-estrutura de Software. Desenvolvido na linguagem Assembly em modo real com o montador NASM, o projeto exigia o desenvolvimento de um jogo simples como kernel após a execução de um bootloader.
+
+Para a execução do jogo, é necessário estar em ambiente Linux e com o NASM e o QEMU instalados. Basta abrir a pasta do jogo pelo terminal e digitar o comando "make all".
+
+---
+
+# tetr-io
+
+tetr.io
+Sobre o jogo
+Hackenge (Hackathon + Challenge) proposta pela cadeira IF977 - Engenharia de Software, cujo objetivo é desenvolver um jogo de Tetris em Javascript. Além disso, o projeto tem por objetivo introduzir abordagens de manipulação de DOM.
+
+Alexandre Burle (aqb)
+Danilo Vaz (dvma)
+Humberto Lopes (hlfs2)
+Matheus Vinícius (mvtna)
+Uanderson Ricardo (urfs)
+
+tetRL.io
+Sobre o Projeto
+O tetRL.io é o projeto final da disciplina de Introdução à Multimídia, do Centro de Informática da Universidade Federal de Pernambuco, o CIn - UFPE. A ideia do projeto é desenvolver um algoritmo de Reinforcement Learning para um single agent jogar o famoso jogo de Tetris. Nesse projeto, a engine de Tetris usada é o tetr.io, um outro projeto de nossa equipe para a disciplina de Engenharia de Software do CIn. Mais detalhes da implementação do jogo em si estão disponíveis no repositório onde está hospedado o nosso projeto. Para isso, clique aqui.
+
+https: //github.com/uandersonricardo/tetr.io
+https: //github.com/uandersonricardo/tetRL.io
+
+---
+
+# porcos-capitalistas
+
+Movimento estudantil que administrou o grêmio estudantil do IFPE - Campus Recife em 2016 e 2017, promovendo diversas campanhas e inovações durante o período de gestão.
+
+O Porcos Capitalistas foi um movimento estudantil iniciado em 2015 que buscava inovar na forma de representar os estudantes. Através de campanhas publicitárias com comunicação moderna e projetos de grande impacto, o Porcos se diferenciou dos tradicionais movimentos políticos que administraram o grêmio estudantil no passado.
+
+Como cofundador e diretor de marketing, tive a oportunidade de acompanhar todo o trabalho do movimento. O lançamento do site do Porcos Capitalistas, baseado na plataforma Wordpress, teve grande impacto para os estudantes. O sistema de avaliação de professores, o banco de provas e o mural de estágio são exemplos de páginas bastante acessadas no portal.
+
+O movimento continuou com novos membros após a saída do IFPE dos fundadores devido a conclusão do curso.
+
+---
+
+# domino-evolution
+
+Jogo de dominó multiplayer desenvolvido em Unity, para a plataforma Android.
+
+Dominó Evolution é um jogo para dispositivos móveis desenvolvido em C# através da engine Unity. Com uma interface simples e elegante, o jogo propõe trazer o dominó aos smartphones de uma forma mais competitiva e profissional.
+
+O jogador tem a opção de jogar o modo offline, contra inteligências artificiais de diferentes níveis; assim como pode jogar os modos multiplayer local e multiplayer online. No modo multiplayer local, o usuário pode jogar com seus amigos através de uma mesma rede local (como uma rede Wi-Fi criada pelo próprio smartphone). No modo multiplayer online, uma conexão com a internet é necessária, e o jogador pode jogar com outros usuários de qualquer região.
+
+Salas multiplayer podem exigir um pagamento de moeda fictícia para a entrada de jogadores (o D$), em troca de uma possível recompensa para o(s) jogador(es) que vencer(em) a partida.
+
+---
+
+# esmeraldina
+
+Plataforma modular de reconhecimento de voz voltada para o controle de dispositivos eletrônicos com conexão sem fio.
+
+Esmeraldina é um sistema de reconhecimento de voz com comunicação LAN construído para atuar na plataforma Android capaz de controlar dispositivos eletrônicos (IoT), a partir de um smartphone com microfone e um computador Windows como servidor.
+
+A aplicação Esmeraldina para computador funciona como um servidor, recebendo requisições dos clientes Android (seja por voz ou texto) e executando funções nos dispositivos que estejam configurados para funcionar com o sistema. Vários clientes podem se conectar ao servidor, com níveis de privilégio diferentes.
+
+Após a instalação do aplicativo para smartphone e da aplicação para o computador, o usuário deve configurar os dispositivos compatíveis no servidor e expandir as funcionalidades do sistema instalando os módulos que desejar.
